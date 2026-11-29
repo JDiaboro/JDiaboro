@@ -3,7 +3,7 @@ When we truly think "I'll kill you!" from the bottom of our hearts...
 
 by that time, the deed has already been done!
 <p align="center">
-  <img src="https://i.pinimg.com/originals/87/ff/ca/87ffca78519a17308fcfe5179c6570bc.gif" alt="banner" width="800">
+  <img src="https://i.pinimg.com/1200x/31/b3/60/31b3609a923f4e565acc78cb59516537.jpg" alt="banner" width="800">
 </p>
 <h2 align="center"> 🍓王の王への栄光。</h2>
 
