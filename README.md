@@ -11,10 +11,10 @@ by that time, the deed has already been done!
 - **I usually sit on the Russian #1 server. Sometimes active, but most of the time AFK.**
 
 <p align="center">
-  <a href="https://t.me/Pr0sci"><img src="https://img.shields.io/badge/Telegram-50872e?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
-  <a href="https://discord.com/users/fleurdiemedizin"><img src="https://img.shields.io/badge/Discord-99236a?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-  <a href="https://steamcommunity.com/profiles/76561199624960992/"><img src="https://img.shields.io/badge/Steam-e3598b?style=for-the-badge&logo=steam&logoColor=white" alt="Steam"></a>
-  <a href="https://boss.atabook.org/"><img src="https://img.shields.io/badge/Atabook-ffc0cb?style=for-the-badge&logo=book&logoColor=white" alt="Atabook"></a>
+  <a href="https://t.me/Pr0sci"><img src="https://img.shields.io/badge/Telegram-D5A930?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
+  <a href="https://discord.com/users/fleurdiemedizin"><img src="https://img.shields.io/badge/Discord-201F38?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://steamcommunity.com/profiles/76561199624960992/"><img src="https://img.shields.io/badge/Steam-10100E?style=for-the-badge&logo=steam&logoColor=white" alt="Steam"></a>
+  <a href="https://boss.atabook.org/"><img src="https://img.shields.io/badge/Atabook-434B4D?style=for-the-badge&logo=book&logoColor=white" alt="Atabook"></a>
 </p>
 <p align="center">
   <img src="https://i.pinimg.com/1200x/91/6f/fb/916ffb84b8c4fe5569d6d0d094941d3a.jpg" alt="banner" width="800">
