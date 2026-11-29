@@ -7,7 +7,7 @@ by that time, the deed has already been done!
 </p>
 <h2 align="center"> 🍓王の王への栄光。</h2>
 
-⤿  𝒴𝑜𝓊 𝒸𝒶𝓃 𝒸𝒶𝓁𝓁 𝓂𝑒 𝐵𝑜𝓈𝓈. 𝐼 𝒹𝑜𝓃'𝓉 𝓂𝒾𝓃𝒹 𝒾𝒻 𝓎𝑜𝓊 𝑔𝒾𝓋𝑒 𝓂𝑒 𝒶 𝓃𝒾𝒸𝓀𝓃𝒶𝓂𝑒
+⤿  𝑦𝑜𝑢 𝑐𝑎𝑛 𝑐𝑎𝑙𝑙 𝑚𝑒 𝑝𝑟𝑜𝑠𝑐𝑖 𝑜𝑟 𝑎𝑖𝑠𝑎
 - **I usually sit on the Russian #1 server. Sometimes active, but most of the time AFK.**
 
 <p align="center">
